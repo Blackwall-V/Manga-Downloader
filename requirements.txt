@@ -1,0 +1,4 @@
+flask==3.1.*
+flask-cors==5.*
+mangadex-downloader==3.*
+requests==2.*
